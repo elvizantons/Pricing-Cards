@@ -1,0 +1,439 @@
+
+/* ===================================
+   1. GLOBAL SETTINGS
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #16a34a;
+    --primary-dark: #15803d;
+    --primary-light: #dcfce7;
+
+    --dark: #111827;
+    --gray: #6b7280;
+    --light-gray: #f3f4f6;
+    --white: #ffffff;
+
+    --border: #e5e7eb;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8fafc;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+
+/* ===================================
+   2. MAIN PRICING SECTION
+=================================== */
+
+.pricing-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 70px 20px;
+}
+
+
+/* ===================================
+   3. HEADER DESIGN
+=================================== */
+
+.pricing-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.subtitle {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.pricing-header h1 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: var(--gray);
+    font-size: 16px;
+}
+
+
+/* ===================================
+   4. MONTHLY / YEARLY TOGGLE
+=================================== */
+
+.billing-toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
+}
+
+.toggle-btn {
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--dark);
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.toggle-btn.active {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.save-badge {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-size: 12px;
+    font-weight: bold;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+
+/* ===================================
+   5. PRICING GRID
+=================================== */
+
+.pricing-container {
+    max-width: 1150px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+/* ===================================
+   6. PRICING CARD DESIGN
+=================================== */
+
+.card {
+    position: relative;
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    padding: 35px 28px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ===================================
+   7. PLAN INFORMATION
+=================================== */
+
+.plan-info h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.plan-description {
+    color: var(--gray);
+    font-size: 14px;
+    min-height: 45px;
+}
+
+
+/* ===================================
+   8. PRICE DESIGN
+=================================== */
+
+.price-container {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+
+    margin: 25px 0;
+}
+
+.price-container::before {
+    content: "₹";
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.price {
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.unit {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+
+/* ===================================
+   9. PLAN BUTTON
+=================================== */
+
+.plan-btn {
+    width: 100%;
+
+    background: var(--dark);
+    color: var(--white);
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 13px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.popular-btn {
+    background: var(--primary);
+}
+
+
+/* ===================================
+   10. FEATURES LIST
+=================================== */
+
+.features {
+    margin-top: 30px;
+}
+
+.features h4 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.features ul {
+    list-style: none;
+}
+
+.features li {
+    color: var(--gray);
+    font-size: 14px;
+
+    margin-bottom: 13px;
+    padding-left: 25px;
+
+    position: relative;
+}
+
+.features li::before {
+    content: "✓";
+
+    position: absolute;
+    left: 0;
+
+    color: var(--primary);
+    font-weight: bold;
+}
+
+
+/* ===================================
+   11. POPULAR PLAN HIGHLIGHT
+=================================== */
+
+.popular-card {
+    border: 2px solid var(--primary);
+    transform: scale(1.03);
+    z-index: 1;
+}
+
+.popular-ribbon {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 7px 20px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+}
+
+
+/* ===================================
+   12. FOOTER
+=================================== */
+
+.pricing-footer {
+    text-align: center;
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 55px;
+}
+
+
+/* ===================================
+   13. RESPONSIVE DESIGN
+=================================== */
+
+@media (max-width: 900px) {
+
+    .pricing-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .popular-card {
+        transform: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .pricing-section {
+        padding: 50px 18px;
+    }
+
+    .pricing-header h1 {
+        font-size: 30px;
+    }
+
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 30px 24px;
+    }
+
+    .popular-card {
+        transform: none;
+    }
+}
+
+/* ===================================
+   14. CARD HOVER EFFECTS
+=================================== */
+
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Move card upward when hovering */
+.card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+}
+
+/* Keep the popular card slightly larger */
+.popular-card {
+    transform: scale(1.03);
+}
+
+.popular-card:hover {
+    transform: scale(1.03) translateY(-6px);
+}
+
+
+/* ===================================
+   15. BUTTON HOVER EFFECTS
+=================================== */
+
+.plan-btn {
+    transition: background-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.plan-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+
+/* ===================================
+   16. ACCESSIBILITY:
+   REDUCED MOTION
+=================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .card,
+    .plan-btn {
+        transition: none;
+    }
+
+    .card:hover,
+    .popular-card:hover,
+    .plan-btn:hover {
+        transform: none;
+    }
+}
+
+/* Responsive layout for tablets and mobile screens */
+@media (max-width: 799px) {
+
+    /* Display all pricing cards in one column */
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Move the Popular plan to the first position */
+    .popular-card {
+        order: -1;
+        transform: none;
+    }
+
+    /* Keep the hover effect working */
+    .popular-card:hover {
+        transform: translateY(-6px);
+    }
+
+}
+
+/* Accessibility: visible keyboard focus */
+.toggle-btn:focus-visible,
+.plan-btn:focus-visible {
+    outline: 3px solid #111827;
+    outline-offset: 4px;
+}
+
+/* Make sure buttons have a clear pointer interaction */
+.toggle-btn,
+.plan-btn {
+    cursor: pointer;
+}
+
+/* Accessibility: improve button and ribbon contrast */
+.plan-btn {
+    background-color: #15803d;
+    color: #ffffff;
+}
+
+.popular-ribbon {
+    background-color: #15803d;
+    color: #ffffff;
+}
